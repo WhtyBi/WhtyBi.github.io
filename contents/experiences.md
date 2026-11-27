@@ -34,7 +34,11 @@
 
 #### 相关链接
 
-- 2026.09，"天山铸剑・丝路戍疆"实践团赴兵团研学纪实推文(本人撰稿). [[哈工大学工部]](https://mp.weixin.qq.com/s/qwtP5Acp1oZ--3xGYfBYjA)
+- 2026.10，入选哈尔滨工业大学2025-2026年度十佳英才候选 (计算学部唯一). [[哈工大学工部]](https://mp.weixin.qq.com/s/P31igIvBQ9Eklqziln-C3g)
+
+- 2026.09，作为学生代表，在哈工大"青春的选择"报告会上分享个人事迹. [[哈工大学工部]](https://mp.weixin.qq.com/s/ncH0sQdCCVKk_tmpgDA_HQ)
+
+- 2026.09，"天山铸剑・丝路戍疆"实践团赴兵团研学纪实推文 (本人撰稿). [[哈工大学工部]](https://mp.weixin.qq.com/s/qwtP5Acp1oZ--3xGYfBYjA)
 
 - 2026.02，个人事迹获哈工大官方公众号、中国青年报等专题报道. [[哈工大公众号]](https://mp.weixin.qq.com/s/3SfwpHkJt8BY0UnjNavLmA) [[中国青年报]](https://mp.weixin.qq.com/s/WNJpWfqA2cYxpSBtz80A-A) [[黑龙江共青团]](https://mp.weixin.qq.com/s/h_Q7vGg4lVvpU7eZ7oXq4g)
 
@@ -48,7 +52,7 @@
 
 - 2025.04，微视频《你可以的》，根据本人亲身经历改编. [[计算学部公众号]](https://mp.weixin.qq.com/s/VXXi_64xH3QOBPGpaclMAA)
 
-- 2025.04，入选哈工大第九届春晖创新成果奖(本科生)候选人，<strong>计算学部仅 2 人</strong>. [[哈工大学工部]](https://mp.weixin.qq.com/s/oWc7MWBfCcbhnNmUWqyNhw)
+- 2025.04，入选哈工大第九届春晖创新成果奖(本科生)候选人 (计算学部仅 2 人). [[哈工大学工部]](https://mp.weixin.qq.com/s/oWc7MWBfCcbhnNmUWqyNhw)
 
 - 2025.04，接受新华社采访，并在哈工大航天馆录制有关航天智能材料的科普讲解. [[新华社]](https://h.xinhuaxmt.com/vh512/share/12511861?d=134ff38&channel=weixin)
 
