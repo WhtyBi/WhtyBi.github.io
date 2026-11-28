@@ -2,7 +2,7 @@
 
 ##### (Published)
 
-- <strong>B. Yin</strong>, D. Li*, H. Chen, J. Liu, and G. Xing, "DA-ISCC: Dynamic Adaptation for Integrated Sensing, Communication, and Computation in SAGINs," IEEE Transactions on Mobile Computing, no. 11, pp. 22086-22101, Nov. 2026.  
+- <strong>B. Yin</strong>, D. Li*, H. Chen, J. Liu, and G. Xing, "DA-ISCC: Dynamic Adaptation for Integrated Sensing, Communication, and Computation in SAGINs," IEEE Transactions on Mobile Computing, vol. 25, no. 11, pp. 22086-22101, Nov. 2026.  
 
 - D. Li, <strong>B. Yin</strong>, D. Yan, J. Liu, G. Xing, and Z. Li, "SAFVIN: Edge Intelligence for Satellite and Autonomous Farm Vehicle Integrated Networks," IEEE Transactions on Mobile Computing, vol. 25, no. 7, pp. 11305-11320, July 2026. 
 
